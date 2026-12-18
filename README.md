@@ -33,23 +33,18 @@ The application is built with **Tauri 2, React, TypeScript and SQLite**. It is d
 - **Local data storage** — SQLite persistence in the Tauri desktop app, with localStorage fallback in the browser preview.
 - **Backup export** — Export your local data as a JSON file from Settings.
 
-## Screenshots
+## UI Preview
 
-Screenshots are not currently included in the repository. Add genuine screenshots of the running application to `docs/screenshots/`, then uncomment and update the image entries below.
+> **Note:** The images below are illustrative UI mockups created for project documentation. They communicate the intended dark interface and feature layout; they are not screenshots captured from the running application.
 
-<!--
 ### Dashboard
-![FocusFlow AI dashboard](docs/screenshots/dashboard.png)
+![FocusFlow AI dashboard UI concept](docs/screenshots/dashboard.svg)
 
-### Tasks and calendar
-![Tasks and calendar](docs/screenshots/tasks-calendar.png)
+### Task management
+![FocusFlow AI tasks UI concept](docs/screenshots/tasks.svg)
 
-### Habits and focus timer
-![Habits and focus timer](docs/screenshots/habits-timer.png)
-
-### Analytics
-![Productivity analytics](docs/screenshots/analytics.png)
--->
+### Focus timer
+![FocusFlow AI focus timer UI concept](docs/screenshots/focus-timer.svg)
 
 ## Tech Stack
 
