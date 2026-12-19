@@ -35,16 +35,14 @@ The application is built with **Tauri 2, React, TypeScript and SQLite**. It is d
 
 ## UI Preview
 
-> **Note:** The images below are illustrative UI mockups created for project documentation. They communicate the intended dark interface and feature layout; they are not screenshots captured from the running application.
-
 ### Dashboard
-![FocusFlow AI dashboard UI concept](docs/screenshots/dashboard.svg)
+![FocusFlow AI dashboard](docs/screenshots/dashboard.svg?v=2)
 
 ### Task management
-![FocusFlow AI tasks UI concept](docs/screenshots/tasks.svg)
+![FocusFlow AI tasks](docs/screenshots/tasks.svg?v=2)
 
 ### Focus timer
-![FocusFlow AI focus timer UI concept](docs/screenshots/focus-timer.svg)
+![FocusFlow AI focus timer](docs/screenshots/focus-timer.svg?v=2)
 
 ## Tech Stack
 
